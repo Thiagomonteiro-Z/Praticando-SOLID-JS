@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Produtividade</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+
+  <div class="container py-5">
+    <div class="card shadow-lg p-4 border-0 rounded-4">
+      <h2 class="text-center mb-4">👋 Bem-vindo, <span id="nomeUsuario" class="text-primary fw-bold">Usuário</span>!</h2>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card p-3 h-100 border-0 bg-body-secondary shadow-sm">
+            <h5 class="text-secondary fw-bold">Sessão</h5>
+            <div id="relogio" class="fs-3 fw-bold text-dark"></div>
+            <div id="tempoSessao" class="text-muted"></div>
+            <input type="text" id="novoNome" class="form-control mt-3" placeholder="Alterar nome do usuário">
+            <button id="btnAlterarNome" class="btn btn-primary mt-2 w-100">Salvar Nome</button>
+            <button id="btnEncerrarSessao" class="btn btn-outline-danger mt-2 w-100">Encerrar Sessão</button>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card p-3 h-100 border-0 bg-body-secondary shadow-sm">
+            <h5 class="text-secondary fw-bold">Links Rápidos</h5>
+            <input id="nomeLink" class="form-control mb-2" placeholder="Nome do site">
+            <input id="urlLink" class="form-control mb-2" placeholder="URL do site (https://...)">
+            <div class="d-flex gap-2">
+              <button id="btnAddLink" class="btn btn-success flex-fill">Adicionar</button>
+              <button id="btnLimparLinks" class="btn btn-outline-secondary flex-fill">Limpar</button>
+            </div>
+            <ul id="listaLinks" class="list-group list-group-flush mt-3"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mt-4 p-4 border-0 bg-body-secondary shadow-sm">
+        <h5 class="text-secondary fw-bold">Minhas Tarefas</h5>
+        <div class="d-flex gap-2 mb-3">
+          <input id="textoTarefa" class="form-control" placeholder="Nova tarefa">
+          <button id="btnAddTarefa" class="btn btn-success">Adicionar</button>
+        </div>
+        <ul id="listaTarefas" class="list-group list-group-flush"></ul>
+        <div id="statsTarefas" class="text-muted mt-2 small"></div>
+      </div>
+
+      <div class="card mt-4 p-4 border-0 bg-body-secondary shadow-sm">
+        <h5 class="text-secondary fw-bold">Informações do Navegador</h5>
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <button id="btnInfoNavegador" class="btn btn-outline-info">Mostrar Informações</button>
+          <button id="btnVoltar" class="btn btn-outline-secondary">Voltar</button>
+          <button id="btnAvancar" class="btn btn-outline-secondary">Avançar</button>
+          <button id="btnGoogle" class="btn btn-outline-primary">Ir para o Google</button>
+        </div>
+        <div id="infoNavegador" class="bg-white p-3 rounded shadow-sm small text-secondary"></div>
+      </div>
+
+      <div id="mensagens" class="alert alert-primary text-center mt-4 d-none"></div>
+
+    </div>
+  </div>
+
+  <script src="painelPessoal.js"></script>
+</body>
+</html>

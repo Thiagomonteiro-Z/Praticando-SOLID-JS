@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="nome" type="text" placeholder="Nome do produto">
+    <input id="preco" type="number" placeholder="Preço">
+    <button id="salvar">Adicionar Produto</button>
+    <hr>
+    <input id="filtroMin" type="number" placeholder="Mín. preço">
+    <select id="ordenarPor">
+        <option value="">Sem ordenação</option>
+        <option value="nome-asc">Nome (A→Z)</option>
+        <option value="preco-asc">Preço (↑)</option>
+        <option value="preco-desc">Preço (↓)</option>
+    </select>
+    <button id="aplicarFiltros">Aplicar Filtros/Ordenação</button>
+    <ul id="lista"></ul>
+    <p id="total">Total: R$ 0,00</p>
+
+    <script src="projetoIntegrador-1.js"></script>
+</body>
+</html>
